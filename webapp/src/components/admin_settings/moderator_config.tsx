@@ -100,7 +100,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             display: 'block',
                             marginBottom: '8px',
-                            color: '#3f4350',
+                            color: 'var(--center-channel-color, #3f4350)',
                             fontSize: '14px',
                             fontWeight: '600',
                         }}
@@ -115,7 +115,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             width: '100%',
                             padding: '8px 12px',
-                            border: '1px solid #d1d5db',
+                            border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                             borderRadius: '4px',
                             fontSize: '14px',
                             boxSizing: 'border-box',
@@ -125,7 +125,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             marginTop: '4px',
                             marginBottom: '0',
-                            color: '#6b7280',
+                            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                             fontSize: '12px',
                         }}
                     >
@@ -138,7 +138,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             display: 'block',
                             marginBottom: '8px',
-                            color: '#3f4350',
+                            color: 'var(--center-channel-color, #3f4350)',
                             fontSize: '14px',
                             fontWeight: '600',
                         }}
@@ -153,7 +153,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             width: '100%',
                             padding: '8px 12px',
-                            border: '1px solid #d1d5db',
+                            border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                             borderRadius: '4px',
                             fontSize: '14px',
                             boxSizing: 'border-box',
@@ -163,7 +163,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             marginTop: '4px',
                             marginBottom: '0',
-                            color: '#6b7280',
+                            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                             fontSize: '12px',
                         }}
                     >
@@ -176,7 +176,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             display: 'block',
                             marginBottom: '8px',
-                            color: '#3f4350',
+                            color: 'var(--center-channel-color, #3f4350)',
                             fontSize: '14px',
                             fontWeight: '600',
                         }}
@@ -189,7 +189,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             width: '100%',
                             padding: '8px 12px',
-                            border: '1px solid #d1d5db',
+                            border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                             borderRadius: '4px',
                             fontSize: '14px',
                             boxSizing: 'border-box',
@@ -208,7 +208,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             marginTop: '4px',
                             marginBottom: '0',
-                            color: '#6b7280',
+                            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                             fontSize: '12px',
                         }}
                     >
@@ -231,7 +231,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             display: 'block',
                             marginBottom: '8px',
-                            color: '#3f4350',
+                            color: 'var(--center-channel-color, #3f4350)',
                             fontSize: '14px',
                             fontWeight: '600',
                         }}
@@ -246,7 +246,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             width: '100%',
                             padding: '8px 12px',
-                            border: '1px solid #d1d5db',
+                            border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                             borderRadius: '4px',
                             fontSize: '14px',
                             boxSizing: 'border-box',
@@ -256,7 +256,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             marginTop: '4px',
                             marginBottom: '0',
-                            color: '#6b7280',
+                            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                             fontSize: '12px',
                         }}
                     >
@@ -268,7 +268,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                     <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px'}}>
                         <label
                             style={{
-                                color: '#3f4350',
+                                color: 'var(--center-channel-color, #3f4350)',
                                 fontSize: '14px',
                                 fontWeight: '600',
                             }}
@@ -289,7 +289,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             width: '100%',
                             padding: '8px 12px',
-                            border: '1px solid #d1d5db',
+                            border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                             borderRadius: '4px',
                             fontSize: '14px',
                             boxSizing: 'border-box',
@@ -300,7 +300,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             marginTop: '4px',
                             marginBottom: '0',
-                            color: '#6b7280',
+                            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                             fontSize: '12px',
                         }}
                     >
@@ -313,7 +313,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             display: 'block',
                             marginBottom: '8px',
-                            color: '#3f4350',
+                            color: 'var(--center-channel-color, #3f4350)',
                             fontSize: '14px',
                             fontWeight: '600',
                         }}
@@ -326,7 +326,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             width: '100%',
                             padding: '8px 12px',
-                            border: '1px solid #d1d5db',
+                            border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                             borderRadius: '4px',
                             fontSize: '14px',
                             boxSizing: 'border-box',
@@ -345,7 +345,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                         style={{
                             marginTop: '4px',
                             marginBottom: '0',
-                            color: '#6b7280',
+                            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                             fontSize: '12px',
                         }}
                     >
@@ -359,11 +359,11 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
     return (
         <div
             style={{
-                border: '1px solid #e6e6e6',
+                border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.12)',
                 borderRadius: '4px',
                 padding: '24px 16px',
                 marginBottom: '24px',
-                backgroundColor: '#f9f9f9',
+                backgroundColor: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.03)',
             }}
         >
 
@@ -372,7 +372,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                     style={{
                         display: 'block',
                         marginBottom: '8px',
-                        color: '#3f4350',
+                        color: 'var(--center-channel-color, #3f4350)',
                         fontSize: '14px',
                         fontWeight: '600',
                     }}
@@ -385,7 +385,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                     style={{
                         width: '100%',
                         padding: '8px 12px',
-                        border: '1px solid #d1d5db',
+                        border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
                         borderRadius: '4px',
                         fontSize: '14px',
                         boxSizing: 'border-box',
@@ -398,7 +398,7 @@ const ModeratorConfig: React.FC<ModeratorConfigProps> = ({id, value, onChange}) 
                     style={{
                         marginTop: '4px',
                         marginBottom: '0',
-                        color: '#6b7280',
+                        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.75)',
                         fontSize: '12px',
                     }}
                 >

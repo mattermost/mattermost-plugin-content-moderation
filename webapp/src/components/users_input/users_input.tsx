@@ -137,16 +137,99 @@ const customStyles: StylesConfig<any, true> = {
     container: (baseStyles) => ({
         ...baseStyles,
     }),
-    control: (baseStyles) => ({
+    control: (baseStyles, state) => ({
         ...baseStyles,
         minHeight: '46px',
+        backgroundColor: 'var(--center-channel-bg, #fff)',
+        borderColor: state.isFocused ? 'var(--button-bg, #1c58d9)' : 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
+        boxShadow: state.isFocused ? '0 0 0 1px var(--button-bg, #1c58d9)' : 'none',
+        '&:hover': {
+            borderColor: state.isFocused ? 'var(--button-bg, #1c58d9)' : 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.48)',
+        },
+    }),
+    menu: (baseStyles) => ({
+        ...baseStyles,
+        backgroundColor: 'var(--center-channel-bg, #fff)',
+        border: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.16)',
     }),
     menuPortal: (baseStyles) => ({
         ...baseStyles,
         zIndex: 9999,
     }),
+    option: (baseStyles, state) => {
+        let backgroundColor = 'transparent';
+        if (state.isSelected) {
+            backgroundColor = 'var(--button-bg, #1c58d9)';
+        } else if (state.isFocused) {
+            backgroundColor = 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08)';
+        }
+        return {
+            ...baseStyles,
+            backgroundColor,
+            color: state.isSelected ? 'var(--button-color, #fff)' : 'var(--center-channel-color, #3f4350)',
+            '&:active': {
+                backgroundColor: state.isSelected ? 'var(--button-bg, #1c58d9)' : 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.16)',
+            },
+        };
+    },
+    noOptionsMessage: (baseStyles) => ({
+        ...baseStyles,
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64)',
+    }),
+    loadingMessage: (baseStyles) => ({
+        ...baseStyles,
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64)',
+    }),
+    singleValue: (baseStyles) => ({
+        ...baseStyles,
+        color: 'var(--center-channel-color, #3f4350)',
+    }),
     multiValue: (baseStyles) => ({
         ...baseStyles,
         borderRadius: '50px',
+        backgroundColor: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08)',
+    }),
+    multiValueLabel: (baseStyles) => ({
+        ...baseStyles,
+        color: 'var(--center-channel-color, #3f4350)',
+    }),
+    multiValueRemove: (baseStyles) => ({
+        ...baseStyles,
+        borderRadius: '50px',
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.56)',
+        '&:hover': {
+            backgroundColor: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.16)',
+            color: 'var(--error-text, #d24b4e)',
+        },
+    }),
+    input: (baseStyles) => ({
+        ...baseStyles,
+        color: 'var(--center-channel-color, #3f4350)',
+    }),
+    placeholder: (baseStyles) => ({
+        ...baseStyles,
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64)',
+    }),
+    indicatorSeparator: (baseStyles) => ({
+        ...baseStyles,
+        backgroundColor: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
+    }),
+    dropdownIndicator: (baseStyles) => ({
+        ...baseStyles,
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.48)',
+        '&:hover': {
+            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.72)',
+        },
+    }),
+    clearIndicator: (baseStyles) => ({
+        ...baseStyles,
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.48)',
+        '&:hover': {
+            color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.72)',
+        },
+    }),
+    loadingIndicator: (baseStyles) => ({
+        ...baseStyles,
+        color: 'rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.48)',
     }),
 };
